@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>Pinecone.NET</PackageId>
     <Authors>neon-sunset, maumar</Authors>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <RepositoryUrl>https://github.com/neon-sunset/Pinecone.NET</RepositoryUrl>
     <PackageProjectUrl>https://github.com/neon-sunset/Pinecone.NET</PackageProjectUrl>
     <PackageTags>Pinecone;PineconeIo;Vector;Database;</PackageTags>
@@ -72,6 +72,7 @@ This is a community library that provides first-class support for Pinecone in C#
       GrpcServices="Client"
       ProtoRoot="..\deps\pinecone-dotnet-client\proto" />
     <None Include="$(MSBuildThisFileDirectory)../README.md" Pack="true" PackagePath="/" />
+    <None Include="$(MSBuildThisFileDirectory)../LICENSE" Pack="true" PackagePath="" />
   </ItemGroup>
 
 </Project>
